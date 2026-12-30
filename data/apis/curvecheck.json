@@ -1,0 +1,32 @@
+{
+  "slug": "curvecheck",
+  "name": "CurveCheck Solana Token Risk API",
+  "provider": "CurveCheck",
+  "category": "cryptocurrency",
+  "description": "Retrieve explained risk scores and recorded risk changes for Solana and pump.fun tokens, and subscribe to signed webhooks.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 10000,
+    "period": "month"
+  },
+  "terms": "The self-serve Free plan costs $0; create a key after signing in with a Solana wallet and send it as a server-side Bearer token. Free per-key limits are 10 requests per minute, 500 per day, 10,000 per month, 25 live checks per day and 1 webhook. All API keys share a daily upstream data budget; when it is exhausted, the API returns the last saved result marked stale or HTTP 503. Exceeding key limits returns HTTP 429. The separate keyless /api/check/{mint} endpoint has its own limits; CurveCheck asks users to cache its results and link back to the coin page. Optional invite-only Partner plan: $99/month. Scores are heuristics, not financial advice.",
+  "docs": "https://curvecheck.net/api",
+  "source": "https://curvecheck.net/partners",
+  "reviewed": "2026-12-30",
+  "endpoints": [
+    "GET /api/v1/tokens/{mint}/risk",
+    "GET /api/v1/tokens/{mint}/events",
+    "GET /api/v1/usage",
+    "GET /api/v1/webhooks",
+    "POST /api/v1/webhooks"
+  ],
+  "tags": [
+    "Solana",
+    "pump.fun",
+    "token risk",
+    "rug check",
+    "webhooks"
+  ],
+  "summary": "Solana token risk scores and change events."
+}
